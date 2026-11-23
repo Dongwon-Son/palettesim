@@ -39,8 +39,8 @@
       ],
       "relative_wall_time": 1.0,
       "throughput_vs_ovphysx": null,
-      "video_start": 5.6,
-      "video_duration": 4.0,
+      "video_start": 7.6,
+      "video_duration": 4.48,
       "capped": false,
       "shown_in_film": true,
       "playback_rate": 1.0
@@ -62,8 +62,8 @@
       ],
       "relative_wall_time": 1.6815211291837524,
       "throughput_vs_ovphysx": null,
-      "video_start": 9.6,
-      "video_duration": 4.0,
+      "video_start": 12.08,
+      "video_duration": 5.4,
       "capped": true,
       "shown_in_film": true,
       "playback_rate": 0.5946996339471643
@@ -85,8 +85,8 @@
       ],
       "relative_wall_time": 3.91276464266718,
       "throughput_vs_ovphysx": null,
-      "video_start": 13.6,
-      "video_duration": 4.0,
+      "video_start": 17.48,
+      "video_duration": 5.04,
       "capped": true,
       "shown_in_film": true,
       "playback_rate": 0.25557376722724084
@@ -130,8 +130,8 @@
       ],
       "relative_wall_time": 4.28776336358007,
       "throughput_vs_ovphysx": null,
-      "video_start": 17.6,
-      "video_duration": 4.0,
+      "video_start": 22.52,
+      "video_duration": 4.72,
       "capped": true,
       "shown_in_film": true,
       "playback_rate": 0.23322182574111308
@@ -153,8 +153,8 @@
       ],
       "relative_wall_time": 0.9212856934828668,
       "throughput_vs_ovphysx": 4.654108268381364,
-      "video_start": 32.4,
-      "video_duration": 3.68,
+      "video_start": 40.4,
+      "video_duration": 5.2,
       "capped": false,
       "shown_in_film": true,
       "playback_rate": 1.0854396275487121
@@ -169,5 +169,20 @@
       "method": "PaletteSim FP32 refined",
       "verified_samples_receipt_sha256": "d57208c68cbd0c2e204cf67179181a8fef09559b486bc9cdd7f88cc2548abedc"
     }
-  ]
+  ],
+  "throughput_chart": {
+    "video_start": 53.88,
+    "video_duration": 6.24,
+    "unit": "20 ms simulation intervals per second (thousands)",
+    "rates_thousands": {
+      "PaletteSim": 18.77575307697254,
+      "MJWarp": 5.729157938005175,
+      "PhysX": 4.608998307663807
+    },
+    "speedups": {
+      "MJWarp": 3.2772273482671754,
+      "PhysX": 4.073716635077162
+    },
+    "verified_benchmark_sha256": "1ca3908a9edab85e17366251cec1c91c2a3e5bde5b5a5abce8a6b75a57473833"
+  }
 }
