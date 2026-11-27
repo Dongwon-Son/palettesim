@@ -12,4 +12,4 @@ The overview is the current paper’s Figure 1, with the original simulation ren
 
 The hero uses the existing 7.36-second silent simulation loop. Reduced motion, data saving, offscreen/hidden-tab pausing, and the background pause button are supported. Only one foreground film plays at a time.
 
-Benchmark values and footage timings are preserved. Internal media filenames and historical benchmark keys remain stable for existing links.
+The opening film uses the paper’s Figure 2 wall times. Its playback speeds are relative to PhysX on flat ground. Internal media filenames and historical benchmark keys remain stable for existing links.

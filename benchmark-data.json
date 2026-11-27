@@ -12,11 +12,11 @@
     "ANYmal-C"
   ],
   "worlds_per_mixed_robot": 32,
-  "timing_scope": "Independent warmed benchmark medians. Footage is illustrative and comes from separate saved rollouts.",
+  "timing_scope": "All film headlines, chart values and playback speed badges use the paper's five-run benchmark medians. The footage illustrates these workloads using separately saved rollouts.",
   "playback": {
     "fps": 25,
     "cap_seconds": 4,
-    "formula": "For measured time ratio R, playback rate is 1/R. Display frames = min(100, round(100R)). Source frame for display frame i is floor(i/R).",
+    "formula": "Playback speed equals the flat-ground PhysX reference median divided by the displayed Figure 2 median. Motion is sampled at 25 fps within the archived excerpt (up to four seconds of moving pictures). The final frame is held for the rest of each shot.",
     "real_time_cases": [
       "ovphysx/primitive_flat"
     ]
@@ -43,30 +43,38 @@
       "video_duration": 4.48,
       "capped": false,
       "shown_in_film": true,
-      "playback_rate": 1.0
+      "playback_rate": 1.0,
+      "figure2_panel": "a",
+      "timing_receipt_sha256": "7a36e9192851fadbd9d5ea3df454c022453c5dcf6962f21c301b3b039f54156d",
+      "motion_frames": 100,
+      "hold_frames": 12
     },
     {
-      "method": "ovphysx",
+      "method": "sapien",
       "case": "primitive_rough",
       "title": "Primitive collision shapes on rough ground",
       "badge": "PhysX",
-      "route": "native_clone",
-      "version": "0.7.0.74035321",
-      "median_seconds": 1.4596821059240028,
+      "route": "persistent_buffers",
+      "version": null,
+      "median_seconds": 1.3459744659485295,
       "samples_seconds": [
-        1.4492075520101935,
-        1.4596821059240028,
-        1.4543606049846858,
-        1.4757075100205839,
-        1.4634121819399297
+        1.3459744659485295,
+        1.3474443719023839,
+        1.3480564769124612,
+        1.3445785980438814,
+        1.3431642720242962
       ],
-      "relative_wall_time": 1.6815211291837524,
+      "relative_wall_time": 1.5505324718641893,
       "throughput_vs_ovphysx": null,
       "video_start": 12.08,
       "video_duration": 5.4,
       "capped": true,
       "shown_in_film": true,
-      "playback_rate": 0.5946996339471643
+      "playback_rate": 0.6449397340242158,
+      "figure2_panel": "b",
+      "timing_receipt_sha256": "e1860ee31aa54054e5ec67347dd96cb6a2a1faa94f6d5a968c0b4df2ff684b90",
+      "motion_frames": 92,
+      "hold_frames": 43
     },
     {
       "method": "ovphysx",
@@ -89,7 +97,11 @@
       "video_duration": 5.04,
       "capped": true,
       "shown_in_film": true,
-      "playback_rate": 0.25557376722724084
+      "playback_rate": 0.25557376722724084,
+      "figure2_panel": "c",
+      "timing_receipt_sha256": "74e90fd6eac108e9a7541b6e7cc6e8a3adcfc483b60a8f75ddcfe9c03cabe6e2",
+      "motion_frames": 100,
+      "hold_frames": 26
     },
     {
       "method": "mosaic",
@@ -114,53 +126,69 @@
       "shown_in_film": false
     },
     {
-      "method": "ovphysx",
+      "method": "sapien",
       "case": "heterogeneous",
       "title": "G1, H2, Go2, and ANYmal-C on rough ground",
       "badge": "PhysX",
-      "route": "grouped",
-      "version": "0.7.0.74035321",
-      "median_seconds": 3.722089093993418,
+      "route": "persistent_buffers",
+      "version": null,
+      "median_seconds": 2.777176111936569,
       "samples_seconds": [
-        3.701672700000927,
-        3.8359564129495993,
-        3.737545471987687,
-        3.6622167910682037,
-        3.722089093993418
+        2.7032765238545835,
+        2.777176111936569,
+        2.8893162086606026,
+        2.850715082138777,
+        2.71626061713323
       ],
-      "relative_wall_time": 4.28776336358007,
+      "relative_wall_time": 3.1992447483828075,
       "throughput_vs_ovphysx": null,
       "video_start": 22.52,
       "video_duration": 4.72,
       "capped": true,
       "shown_in_film": true,
-      "playback_rate": 0.23322182574111308
+      "playback_rate": 0.31257377245223017,
+      "figure2_panel": "d",
+      "timing_receipt_sha256": "b449b8dbaa3dc03b1bd001d263517728a1eab122546d0fd35e91e6fbfda9531d",
+      "motion_frames": 77,
+      "hold_frames": 41
     },
     {
       "method": "mosaic",
       "case": "heterogeneous",
       "title": "G1, H2, Go2, and ANYmal-C on rough ground",
       "badge": "PaletteSim",
-      "route": "fp32_normal_refined",
+      "route": "affine_fp16_normal",
       "version": null,
-      "median_seconds": 0.7997426959918812,
+      "median_seconds": 0.6817303118295968,
       "samples_seconds": [
-        0.7874727529706433,
-        0.8021299840183929,
-        0.7997426959918812,
-        0.8063314530299976,
-        0.7958410229766741
+        0.6751046879217029,
+        0.6799310189671814,
+        0.6848159921355546,
+        0.6874287449754775,
+        0.6817303118295968
       ],
-      "relative_wall_time": 0.9212856934828668,
-      "throughput_vs_ovphysx": 4.654108268381364,
+      "relative_wall_time": 0.7853380671682898,
+      "throughput_vs_ovphysx": null,
       "video_start": 40.4,
       "video_duration": 5.2,
       "capped": false,
       "shown_in_film": true,
-      "playback_rate": 1.0854396275487121
+      "playback_rate": 1.2733369765274736,
+      "figure2_panel": "d",
+      "timing_receipt_sha256": "05f62348b63c836a2c684f719666b8b82f554712dd3b56c56cc3fd1ec6a8db73",
+      "precision": "affine_fp16",
+      "solver": "normal",
+      "throughput_vs_physx": 4.073716635077162,
+      "motion_frames": 78,
+      "hold_frames": 52
     }
   ],
   "timing_sources": [
+    {
+      "method": "Figure 2 wall-time measurements",
+      "verified_samples_receipt_sha256": "1ca3908a9edab85e17366251cec1c91c2a3e5bde5b5a5abce8a6b75a57473833",
+      "figure2_sha256": "b7f5050c1e05be3dfe3c5fcf2e9cdb6562cb5753c4cec9550d0f0b398a1bc4d8"
+    },
     {
       "method": "OVPhysX 0.7",
       "verified_samples_receipt_sha256": "77abe4521d2277f426f1d9fe23265349897d402cf76e4febbe6088c3d0263d07"
